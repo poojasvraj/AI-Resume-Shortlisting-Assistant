@@ -1,0 +1,41 @@
+candidate_id,degree,experience_years,skills,projects,certifications
+CAND001,B.Tech Computer Science,2,Python; SQL; Pandas; Streamlit,Student performance dashboard,Python for Everybody
+CAND002,B.Sc Computer Science,1,Java; OOP; MySQL; JDBC,Library management application,Java Programming
+CAND003,B.E Information Technology,3,Python; Django; REST API; PostgreSQL,Task tracking web application,Django Fundamentals
+CAND004,MCA,4,Java; Spring Boot; REST API; MySQL,Employee management system,Spring Boot Certification
+CAND005,B.Tech Computer Science,0,HTML; CSS; JavaScript; React,Responsive portfolio website,None
+CAND006,B.Sc Information Technology,2,Python; Flask; SQLite; Git,Inventory tracking application,Flask Basics
+CAND007,B.E Computer Science,5,Java; Spring Boot; Microservices; Docker,Order processing application,Docker Essentials
+CAND008,M.Sc Data Science,2,Python; Pandas; NumPy; Scikit-learn,Customer churn prediction,Machine Learning Foundations
+CAND009,B.Tech Information Technology,1,C++; Data Structures; Algorithms; Git,Data structure visualisation,None
+CAND010,MCA,3,Python; SQL; FastAPI; PostgreSQL,Book catalogue API,FastAPI Fundamentals
+CAND011,B.E Computer Science,2,JavaScript; Node.js; Express; MongoDB,Event registration website,Node.js Developer
+CAND012,B.Sc Computer Science,0,Python; SQL; Excel,Retail sales analysis,SQL Basics
+CAND013,B.Tech Computer Science,4,Python; Django; PostgreSQL; REST API,Course management portal,Django Developer
+CAND014,B.E Information Technology,2,Java; Spring Boot; MySQL; Git,User registration backend,Spring Boot Fundamentals
+CAND015,M.Sc Computer Science,6,Python; PyTorch; NLP; Pandas,Text classification prototype,Deep Learning Specialization
+CAND016,BCA,1,HTML; CSS; JavaScript; Bootstrap,College website,Frontend Development
+CAND017,B.Tech Computer Science,3,C#; .NET; SQL Server; REST API,Equipment booking application,.NET Fundamentals
+CAND018,MCA,2,Python; Flask; Pandas; Matplotlib,Data reporting dashboard,Data Analysis with Python
+CAND019,B.E Computer Science,1,Java; OOP; Collections; SQL,Banking application,Core Java
+CAND020,B.Sc Information Technology,5,PHP; Laravel; MySQL; JavaScript,Content management system,Laravel Basics
+CAND021,B.Tech Computer Science,2,Python; Selenium; Pytest; Git,Automated web testing,Software Testing
+CAND022,M.Sc Data Science,3,R; Python; SQL; Tableau,Business insights dashboard,Tableau Specialist
+CAND023,B.E Information Technology,0,Java; HTML; CSS; MySQL,Student record application,None
+CAND024,MCA,4,Java; Spring Boot; Hibernate; REST API,Product catalogue service,Hibernate and JPA
+CAND025,B.Tech Computer Science,1,Python; OpenCV; NumPy; Git,Image processing application,Computer Vision Basics
+CAND026,BCA,2,JavaScript; React; Redux; CSS,Task list application,React Developer
+CAND027,B.E Computer Science,7,Python; AWS; Docker; CI/CD,Cloud web service,AWS Cloud Practitioner
+CAND028,M.Sc Computer Science,3,SQL; Python; Power BI; Excel,Sales analysis dashboard,Power BI Data Analyst
+CAND029,B.Tech Information Technology,2,C; Data Structures; Linux; Git,Command line utilities,Linux Essentials
+CAND030,MCA,1,Python; FastAPI; SQLAlchemy; SQLite,Student API,Python Backend Development
+CAND031,B.E Computer Science,5,Java; Kafka; Spring Boot; PostgreSQL,Order processing service,Kafka Fundamentals
+CAND032,B.Sc Computer Science,2,Python; Pandas; SQL; Excel,HR data analysis,Data Analytics
+CAND033,B.Tech Computer Science,3,TypeScript; Angular; REST API; Git,Admin dashboard,Angular Fundamentals
+CAND034,MCA,0,HTML; CSS; Python; SQL,Portfolio website,None
+CAND035,B.E Information Technology,4,Python; Django; Redis; Docker,Job listing application,Docker Essentials
+CAND036,M.Sc Data Science,1,Python; Scikit-learn; Matplotlib; SQL,House price prediction,Applied Machine Learning
+CAND037,B.Tech Computer Science,2,Java; Spring Boot; JUnit; Maven,REST API testing,JUnit Testing
+CAND038,BCA,3,PHP; MySQL; HTML; JavaScript,Appointment booking website,Web Development
+CAND039,B.E Computer Science,6,Python; Airflow; SQL; AWS,ETL data pipeline,AWS Data Engineering
+CAND040,MCA,2,JavaScript; Node.js; Express; PostgreSQL,Feedback collection API,Node.js Developer
