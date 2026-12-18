@@ -1,15 +1,15 @@
 import streamlit as st
 import pandas as pd
 import json
+import os
 import re
 import time
 from pathlib import Path
-
-PROMPT_DIR = Path(__file__).parent / "prompts"
-
-def load_prompt(filename):
-    return (PROMPT_DIR / filename).read_text(encoding="utf-8")
 from google import genai
+
+BASE_DIR = Path(__file__).parent
+PROMPT_DIR = BASE_DIR / "prompts"
+DATA_FILE = BASE_DIR / "data" / "candidates.csv"
 
 # ---------------- PAGE CONFIGURATION ----------------
 
@@ -24,18 +24,30 @@ st.caption("AI-Powered Candidate Screening and Shortlisting System")
 
 # ---------------- GEMINI CONFIGURATION ----------------
 
-MODEL_NAME = "gemini-3.5-flash-lite"
-from pathlib import Path
+MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
-PROMPT_DIR = Path(__file__).parent / "prompts"
 
 def load_prompt(filename):
     prompt_path = PROMPT_DIR / filename
     return prompt_path.read_text(encoding="utf-8")
 
 
+def get_api_key():
+    # Streamlit Cloud uses secrets.toml, a local run can just export GEMINI_API_KEY
+    try:
+        key = st.secrets.get("GEMINI_API_KEY")
+    except Exception:
+        key = None
+    return key or os.environ.get("GEMINI_API_KEY")
+
+
 def get_gemini_client():
-    api_key = st.secrets["GEMINI_API_KEY"]
+    api_key = get_api_key()
+    if not api_key:
+        raise RuntimeError(
+            "GEMINI_API_KEY not set. Add it to .streamlit/secrets.toml "
+            "or export it as an environment variable."
+        )
     return genai.Client(api_key=api_key)
 
 
@@ -69,7 +81,7 @@ try:
     if uploaded_file is not None:
         candidates = pd.read_csv(uploaded_file)
     else:
-        candidates = pd.read_csv("data/candidates.csv")
+        candidates = pd.read_csv(DATA_FILE)
 
     if candidates.empty:
         st.error("CSV file is empty.")
@@ -147,9 +159,6 @@ try:
     st.success("Candidate dataset validated successfully!")
     st.write("Total candidates:", len(candidates))
 
-    st.subheader("Candidate Dataset Preview")
-    st.dataframe(candidates, width="stretch")
-
 except FileNotFoundError:
     st.error("Default candidates.csv file not found.")
     st.stop()
@@ -174,9 +183,9 @@ st.sidebar.title("Navigation")
 page = st.sidebar.radio(
     "Select Page",
     [
+        "AI Shortlisting",
         "Dashboard",
         "Candidate Dataset",
-        "AI Shortlisting",
         "About"
     ]
 )
