@@ -95,3 +95,21 @@ Live Application Link: To be added after Streamlit Community Cloud deployment.
 11. Author
 
 Resume Shortlisting Assistant – Generative AI Mini Project (AI-12)
+9. How to Run
+
+```
+pip install -r requirements.txt
+export GEMINI_API_KEY=your_key      # or put it in .streamlit/secrets.toml
+streamlit run app.py
+```
+
+The app opens on the AI Shortlisting page. Enter a job description and click "Analyze Candidates with Gemini AI".
+
+10. Tests
+
+`test_app.py` runs the whole app with a fake Gemini client, so it needs no API key:
+
+```
+pip install pytest
+pytest test_app.py
+```
